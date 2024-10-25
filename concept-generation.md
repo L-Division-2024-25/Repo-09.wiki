@@ -1,1 +1,0 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fusabilitygeek.com%2Ftouchscreen-desktops-yay-nay%2F&psig=AOvVaw21r70AgVigFBQl**``````**AD8kPXvO&ust=1729936067464000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKCtw6egqYkDFQAAAAAdAAAAABAE)
