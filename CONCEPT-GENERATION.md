@@ -1,4 +1,18 @@
 
+## Activity 1
+ 0 | User perspective | Engineer perspective
+-- | -----------|-----------|
+1 | It should be a little cheap | The machine should hold 6 X 6 materials
+2 | It should work smooothly | It should work smoothly
+3 | The battery backup must be good | It should check components through sensors
+4 | It should accept easieat payment method | it should have good locking
+5 |   | It should have battery backup
+6 |   |  
+7 |   |  
+
+## Function tree
+
+
 
 Subfunctions | concept 1 | concept 2 | concept 3 | concept 4 | Concept 5 |
 -------------|-----------|-----------|-----------|-----------|-----------|
